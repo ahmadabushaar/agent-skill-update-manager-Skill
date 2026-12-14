@@ -1,0 +1,15 @@
+.env
+.env.*
+*.key
+*.pem
+*.p12
+secrets*
+credentials*
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.zip
+*.skill
