@@ -8,6 +8,31 @@ Keeps your agent skills updated from their original source only, with backups, h
 
 An **Agent Skill**: a `SKILL.md` file with instructions, plus helper files (`references/`, `scripts/`, `assets/`). It follows the open [Agent Skills](https://agentskills.io) format, so it works with any AI agent or LLM, not one vendor. The agent loads it only when your request matches. The skill's instructions are written in Arabic; the agent answers in your language.
 
+## Features
+
+- Keeps a register of every installed skill and where it came from (its original source).
+- Checks for updates daily from that original source only, never from look-alike copies.
+- Backs up every skill before updating it, and holds risky changes (new scripts, network calls, permission changes) for your approval.
+- Finds skills that overlap or confuse the agent, and reports them.
+
+## Example prompts
+
+Just ask in plain language, in any language. For example:
+
+> I just installed a new skill from GitHub, register it
+
+> Check all my skills for updates
+
+> Which of my skills are conflicting with each other?
+
+> Show me the last update report
+
+## What you get
+
+An update report: what was updated, what was held back and why, and which skills look broken or noisy.
+
+> **Setup note:** Set `SKILL_KEEPER_ZIP_DIRS` to the folder(s) where you keep skill ZIPs.
+
 ## Install
 
 **Any coding agent** (Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf and more), one command:
@@ -42,6 +67,8 @@ MIT.
 <div dir="rtl">
 
 ## بالعربي
+
+بتسجّل مصدر كل سكل، وبتحدّث السكلز كل يوم من مصدرها الأصلي بس، مع نسخة احتياط، وبتوقف التحديثات الخطرة لحتى توافق.
 
 هاي سكل (Agent Skill) بتشتغل مع أي وكيل ذكاء اصطناعي أو أي LLM، مو بس Claude. ركّبها بأمر واحد: `npx skills add ahmadabushaar/agent-skill-update-manager-Skill`، أو انسخ محتوى `SKILL.md` كتعليمات للموديل اللي بتستعملو.
 
